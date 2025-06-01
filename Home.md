@@ -1,6 +1,6 @@
 <table border="1">
     <tr>
-        <th>Nome</th>
+        <th>Name</th>
         <th>Email</th>
     </tr>
     <tr>
